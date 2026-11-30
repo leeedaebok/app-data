@@ -1,0 +1,2249 @@
+{
+ "schema": 1,
+ "version": 1,
+ "updated": "2026-11-30",
+ "themes": [
+  {
+   "id": "gratitude",
+   "title": "Gratitude",
+   "desc": "Notice the people, places, and small moments that quietly make life better."
+  },
+  {
+   "id": "reflection",
+   "title": "Self-Reflection",
+   "desc": "Look honestly at how you think, feel, and spend your days."
+  },
+  {
+   "id": "growth",
+   "title": "Goals & Growth",
+   "desc": "Turn big hopes into small next steps and learn from every try."
+  },
+  {
+   "id": "relationships",
+   "title": "Relationships",
+   "desc": "Explore the friends, family, and connections that shape you."
+  },
+  {
+   "id": "calm",
+   "title": "Calm & Stillness",
+   "desc": "Slow down, unclench, and make a little room to breathe."
+  },
+  {
+   "id": "work",
+   "title": "Work & Purpose",
+   "desc": "Think about what you do all day and why it matters to you."
+  },
+  {
+   "id": "memories",
+   "title": "Memories",
+   "desc": "Revisit the scenes, places, and people from your past."
+  },
+  {
+   "id": "creativity",
+   "title": "Creativity",
+   "desc": "Play with words, ideas, and imagination for a few minutes."
+  },
+  {
+   "id": "body",
+   "title": "Body & Energy",
+   "desc": "Check in with how you move, rest, eat, and recharge."
+  },
+  {
+   "id": "values",
+   "title": "Values & Character",
+   "desc": "Clarify what you stand for and how it shows up day to day."
+  }
+ ],
+ "prompts": [
+  {
+   "id": "gra-001",
+   "theme": "gratitude",
+   "text": "What small thing went right today that you almost didn't notice?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-002",
+   "theme": "gratitude",
+   "text": "Name a sound you heard this week that you would miss if it disappeared from your life.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-003",
+   "theme": "gratitude",
+   "text": "Who did something for you recently without being asked, and what exactly did they do?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-004",
+   "theme": "gratitude",
+   "text": "What is one object in your home that quietly makes your days easier?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-005",
+   "theme": "gratitude",
+   "text": "Think of a meal you enjoyed lately. What made it good beyond the taste?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-006",
+   "theme": "gratitude",
+   "text": "What skill do you have today that you once struggled to learn?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-007",
+   "theme": "gratitude",
+   "text": "Which part of your daily routine would you keep even if you could change everything else?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-008",
+   "theme": "gratitude",
+   "text": "What did a stranger do this month that made your day a little lighter?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-009",
+   "theme": "gratitude",
+   "text": "Describe a view you see often that you have stopped really looking at.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-010",
+   "theme": "gratitude",
+   "text": "What problem do you no longer have that used to weigh on you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-011",
+   "theme": "gratitude",
+   "text": "Who taught you something useful that you still use without thinking about it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-012",
+   "theme": "gratitude",
+   "text": "What is a comfort you have today that a younger you would be amazed by?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-013",
+   "theme": "gratitude",
+   "text": "Which season of the year are you most glad to live through, and why?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-014",
+   "theme": "gratitude",
+   "text": "What mistake are you now thankful you made?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-015",
+   "theme": "gratitude",
+   "text": "Think of a friend's habit that you appreciate. When did you last tell them?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-016",
+   "theme": "gratitude",
+   "text": "Who made you feel welcome somewhere new, and how did they do it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-017",
+   "theme": "gratitude",
+   "text": "What did your body let you do today that you usually take for granted?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-018",
+   "theme": "gratitude",
+   "text": "Which book, song, or film arrived in your life at exactly the right time?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-019",
+   "theme": "gratitude",
+   "text": "What would you write in a thank-you note to yourself from five years ago?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-020",
+   "theme": "gratitude",
+   "text": "What ordinary tool or appliance would you hate to live without for a week?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-021",
+   "theme": "gratitude",
+   "text": "Who is someone you rarely think about but who made your life better anyway?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-022",
+   "theme": "gratitude",
+   "text": "What did someone lend, share, or give you that you never paid back?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-023",
+   "theme": "gratitude",
+   "text": "What made you laugh this week, and who were you with?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-024",
+   "theme": "gratitude",
+   "text": "Describe a place in your neighborhood that you're glad exists.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-025",
+   "theme": "gratitude",
+   "text": "What news, message, or letter made you happy recently?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-026",
+   "theme": "gratitude",
+   "text": "What do you have more of now than you did a year ago?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-027",
+   "theme": "gratitude",
+   "text": "Which of your own qualities are you thankful for on difficult days?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-028",
+   "theme": "gratitude",
+   "text": "What is something you took for granted until it was briefly gone?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-029",
+   "theme": "gratitude",
+   "text": "Picture your favorite chair, bed, or corner. What does it give you each day?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-030",
+   "theme": "gratitude",
+   "text": "What tradition, big or small, are you glad someone started?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-031",
+   "theme": "gratitude",
+   "text": "Who in your life makes ordinary chores feel less like work?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-032",
+   "theme": "gratitude",
+   "text": "What lucky break came your way, and what did you do with it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-033",
+   "theme": "gratitude",
+   "text": "What did the weather give you today, even if it wasn't perfect?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-034",
+   "theme": "gratitude",
+   "text": "What are three things you're grateful for right now, and why does each one matter?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-035",
+   "theme": "gratitude",
+   "text": "Which simple pleasure costs you nothing and still feels like a treat?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-036",
+   "theme": "gratitude",
+   "text": "If your hands could hear you, what would you thank them for?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gra-037",
+   "theme": "gratitude",
+   "text": "When did someone forgive you, and how did it change things between you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-001",
+   "theme": "reflection",
+   "text": "What did you spend the most energy on today, and was it worth it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-002",
+   "theme": "reflection",
+   "text": "When did you last change your mind about something important?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-003",
+   "theme": "reflection",
+   "text": "What do you say yes to that you'd secretly like to say no to?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-004",
+   "theme": "reflection",
+   "text": "Which compliment do you have trouble believing, and why?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-005",
+   "theme": "reflection",
+   "text": "What does a good day look like for you, hour by hour?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-006",
+   "theme": "reflection",
+   "text": "What topic could you talk about for an hour without getting bored?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-007",
+   "theme": "reflection",
+   "text": "Which of your habits would surprise people who only know you casually?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-008",
+   "theme": "reflection",
+   "text": "What do you tend to do when you feel ignored?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-009",
+   "theme": "reflection",
+   "text": "In which moments do you feel most like yourself?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-010",
+   "theme": "reflection",
+   "text": "What belief about yourself did you pick up as a kid that you still carry?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-011",
+   "theme": "reflection",
+   "text": "What have you been avoiding thinking about? Give it five minutes on the page.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-012",
+   "theme": "reflection",
+   "text": "Which emotion showed up most often for you this week?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-013",
+   "theme": "reflection",
+   "text": "How would your closest friend describe you in three words? Do you agree?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-014",
+   "theme": "reflection",
+   "text": "What kind of encouragement actually gets you moving?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-015",
+   "theme": "reflection",
+   "text": "What did you do today only because someone else expected it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-016",
+   "theme": "reflection",
+   "text": "Where in your life are you more patient than you give yourself credit for?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-017",
+   "theme": "reflection",
+   "text": "What is one thing you pretend to like?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-018",
+   "theme": "reflection",
+   "text": "If your week were a chapter in a book, what would its title be?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-019",
+   "theme": "reflection",
+   "text": "What do you need more of right now: rest, challenge, or connection?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-020",
+   "theme": "reflection",
+   "text": "What small decision do you keep putting off, and what is the real reason?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-021",
+   "theme": "reflection",
+   "text": "How do you act differently when no one is watching?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-022",
+   "theme": "reflection",
+   "text": "Which part of your personality has changed the most in the last five years?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-023",
+   "theme": "reflection",
+   "text": "Which of your reactions today would you like to replay differently?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-024",
+   "theme": "reflection",
+   "text": "What do you envy in other people, and what does that tell you about what you want?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-025",
+   "theme": "reflection",
+   "text": "When do you feel the urge to check your phone, and what are you looking for?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-026",
+   "theme": "reflection",
+   "text": "What would you do with a completely free Saturday and no obligations?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-027",
+   "theme": "reflection",
+   "text": "What kind of person do you become when you're tired?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-028",
+   "theme": "reflection",
+   "text": "What question do you wish people would ask you more often?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-029",
+   "theme": "reflection",
+   "text": "What are you proud of that you rarely mention?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-030",
+   "theme": "reflection",
+   "text": "Which of your opinions are you least sure about?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-031",
+   "theme": "reflection",
+   "text": "Where does your mind usually wander while you wait in line?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-032",
+   "theme": "reflection",
+   "text": "What do you tell yourself after a mistake? Would you say that to a friend?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-033",
+   "theme": "reflection",
+   "text": "What are you holding onto that you could set down?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-034",
+   "theme": "reflection",
+   "text": "What does \"enough\" mean to you right now?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-035",
+   "theme": "reflection",
+   "text": "Which part of today felt the most honest?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-036",
+   "theme": "reflection",
+   "text": "If you could ask your future self one question, what would it be?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "ref-037",
+   "theme": "reflection",
+   "text": "What part of yourself do you keep hidden at first, and when do you let it show?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-001",
+   "theme": "growth",
+   "text": "What skill would you like to be noticeably better at by this time next year?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-002",
+   "theme": "growth",
+   "text": "What tiny step toward a goal could you take in the next ten minutes?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-003",
+   "theme": "growth",
+   "text": "Which goal are you chasing because you want it, and which because you think you should?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-004",
+   "theme": "growth",
+   "text": "What did you try for the first time recently, and how did it go?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-005",
+   "theme": "growth",
+   "text": "What would you attempt if a clumsy first try were completely fine?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-006",
+   "theme": "growth",
+   "text": "Describe a moment when you surprised yourself by doing something hard.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-007",
+   "theme": "growth",
+   "text": "What habit would make next month easier if you started it today?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-008",
+   "theme": "growth",
+   "text": "What did your last setback show you about how you handle pressure?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-009",
+   "theme": "growth",
+   "text": "Who is a few steps ahead of you on a path you want to follow, and what can they teach you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-010",
+   "theme": "growth",
+   "text": "What are you currently practicing, even if no one else notices?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-011",
+   "theme": "growth",
+   "text": "What would progress look like this week if it were measured in inches, not miles?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-012",
+   "theme": "growth",
+   "text": "What goal did you drop that you might want to pick up again?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-013",
+   "theme": "growth",
+   "text": "What usually derails you when you're building a new habit?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-014",
+   "theme": "growth",
+   "text": "What feedback stung at first but turned out to be right?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-015",
+   "theme": "growth",
+   "text": "Picture an ordinary Tuesday three years from now. What would you like it to include?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-016",
+   "theme": "growth",
+   "text": "What are you good at now that started as something you were bad at?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-017",
+   "theme": "growth",
+   "text": "Which comfort zone have you outgrown without noticing?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-018",
+   "theme": "growth",
+   "text": "What could you stop doing to make room for something new?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-019",
+   "theme": "growth",
+   "text": "If you had to teach a beginner something tomorrow, what would you teach?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-020",
+   "theme": "growth",
+   "text": "What question about your future keeps coming back to you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-021",
+   "theme": "growth",
+   "text": "What would you do differently if you could start this year over?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-022",
+   "theme": "growth",
+   "text": "Which of your goals would still matter if no one ever knew you reached it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-023",
+   "theme": "growth",
+   "text": "What would you like to learn just for the joy of it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-024",
+   "theme": "growth",
+   "text": "What is the next small milestone on your biggest goal, and when will you reach it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-025",
+   "theme": "growth",
+   "text": "What resource, person, or tool have you not tapped yet that could help you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-026",
+   "theme": "growth",
+   "text": "When did you last ask for help on purpose, and what happened?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-027",
+   "theme": "growth",
+   "text": "What fear feels smaller now than it did a year ago?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-028",
+   "theme": "growth",
+   "text": "What would \"good enough\" look like for a project you keep polishing?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-029",
+   "theme": "growth",
+   "text": "Which of your routines has quietly stopped serving you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-030",
+   "theme": "growth",
+   "text": "What would you like to be able to say about yourself when this year ends?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-031",
+   "theme": "growth",
+   "text": "What did you practice today, even a little?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-032",
+   "theme": "growth",
+   "text": "What part of getting older has turned out better than you expected?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-033",
+   "theme": "growth",
+   "text": "In plain words, what does success look like to you right now?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-034",
+   "theme": "growth",
+   "text": "What would you need to believe about yourself to take your next big step?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-035",
+   "theme": "growth",
+   "text": "What did you finish recently, and how did it feel to be done?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-036",
+   "theme": "growth",
+   "text": "Which goal could you share with someone to make it feel more real?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "gro-037",
+   "theme": "growth",
+   "text": "What advice would you give yourself on the first day of a new challenge?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-001",
+   "theme": "relationships",
+   "text": "Who did you feel closest to this week, and what made it feel that way?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-002",
+   "theme": "relationships",
+   "text": "What conversation do you keep replaying, and what would you add to it now?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-003",
+   "theme": "relationships",
+   "text": "Which friend would you call first with good news, and why them?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-004",
+   "theme": "relationships",
+   "text": "What do you wish someone understood about you without you having to explain?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-005",
+   "theme": "relationships",
+   "text": "How do you usually show care, and how do you like to receive it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-006",
+   "theme": "relationships",
+   "text": "Who have you lost touch with that you'd like to hear from again?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-007",
+   "theme": "relationships",
+   "text": "What small gesture from someone do you still remember years later?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-008",
+   "theme": "relationships",
+   "text": "When did you last really listen to someone without planning your reply?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-009",
+   "theme": "relationships",
+   "text": "What does a good friend do that a casual friend doesn't?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-010",
+   "theme": "relationships",
+   "text": "Describe a family habit or saying that still shows up in how you live.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-011",
+   "theme": "relationships",
+   "text": "Who in your life makes you feel braver?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-012",
+   "theme": "relationships",
+   "text": "What boundary have you set that made a relationship better?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-013",
+   "theme": "relationships",
+   "text": "What disagreement are you glad you had?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-014",
+   "theme": "relationships",
+   "text": "Which relationship in your life deserves more of your time right now?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-015",
+   "theme": "relationships",
+   "text": "What did a friendship that ended teach you about yourself?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-016",
+   "theme": "relationships",
+   "text": "Who do you admire for the way they treat other people?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-017",
+   "theme": "relationships",
+   "text": "Who would you like to thank but haven't yet, and what would you say?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-018",
+   "theme": "relationships",
+   "text": "How do you act around people you've just met compared with old friends?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-019",
+   "theme": "relationships",
+   "text": "What is your favorite memory of a meal shared with others?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-020",
+   "theme": "relationships",
+   "text": "Who can you be completely silly around?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-021",
+   "theme": "relationships",
+   "text": "What question would you like to ask an older relative or mentor someday?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-022",
+   "theme": "relationships",
+   "text": "What do you appreciate about someone you find difficult?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-023",
+   "theme": "relationships",
+   "text": "When do you feel most connected to other people, and when least?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-024",
+   "theme": "relationships",
+   "text": "Which neighbor, coworker, or acquaintance would you like to know better?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-025",
+   "theme": "relationships",
+   "text": "How has someone changed your mind through kindness rather than argument?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-026",
+   "theme": "relationships",
+   "text": "What is one way you could make someone's day easier tomorrow?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-027",
+   "theme": "relationships",
+   "text": "What do you need from the people around you that you haven't asked for?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-028",
+   "theme": "relationships",
+   "text": "Who knew you at your most awkward and liked you anyway?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-029",
+   "theme": "relationships",
+   "text": "What makes you trust someone?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-030",
+   "theme": "relationships",
+   "text": "What inside joke or ritual do you share that no one else would understand?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-031",
+   "theme": "relationships",
+   "text": "Describe the best compliment a friend ever gave you.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-032",
+   "theme": "relationships",
+   "text": "Who taught you how to apologize well, or how not to?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-033",
+   "theme": "relationships",
+   "text": "What would your ideal evening with friends look like?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-034",
+   "theme": "relationships",
+   "text": "Which person comes to mind when you hear the word \"home\"?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-035",
+   "theme": "relationships",
+   "text": "What do you and a close friend disagree on but laugh about?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-036",
+   "theme": "relationships",
+   "text": "How have your friendships changed over the past ten years?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "rel-037",
+   "theme": "relationships",
+   "text": "What message could you send today to someone who'd be glad to hear from you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-001",
+   "theme": "calm",
+   "text": "Look around and name five things you can see. Which one is most pleasant to rest your eyes on?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-002",
+   "theme": "calm",
+   "text": "Where is your favorite place to sit and do nothing?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-003",
+   "theme": "calm",
+   "text": "What does your breathing feel like at this moment, without trying to change it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-004",
+   "theme": "calm",
+   "text": "What worry can you set aside until tomorrow, and where will you \"put\" it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-005",
+   "theme": "calm",
+   "text": "Describe the quietest moment of your day.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-006",
+   "theme": "calm",
+   "text": "What activity makes time seem to slow down for you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-007",
+   "theme": "calm",
+   "text": "Which sound helps you settle: rain, music, voices, or silence?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-008",
+   "theme": "calm",
+   "text": "What could you remove from tomorrow's schedule to make it lighter?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-009",
+   "theme": "calm",
+   "text": "What is outside your control this week, and what is within it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-010",
+   "theme": "calm",
+   "text": "Describe a place, real or imagined, where you feel completely at ease.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-011",
+   "theme": "calm",
+   "text": "Which part of your body is holding the most tension right now?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-012",
+   "theme": "calm",
+   "text": "How do you spend the first ten minutes after waking up, and how would you like to?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-013",
+   "theme": "calm",
+   "text": "When did you last feel truly unhurried?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-014",
+   "theme": "calm",
+   "text": "What did you do slowly today, on purpose or by accident?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-015",
+   "theme": "calm",
+   "text": "What small ritual helps you wind down at night?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-016",
+   "theme": "calm",
+   "text": "What thought has been looping in your head today? Write it out in full, then read it back.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-017",
+   "theme": "calm",
+   "text": "What does \"slow down\" mean for you in practical terms?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-018",
+   "theme": "calm",
+   "text": "Which tasks drain you most, and could any of them be simplified?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-019",
+   "theme": "calm",
+   "text": "What is one thing you can let be imperfect today?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-020",
+   "theme": "calm",
+   "text": "Describe the last sky, tree, or sunset you really paid attention to.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-021",
+   "theme": "calm",
+   "text": "What would a calmer version of you do differently this week?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-022",
+   "theme": "calm",
+   "text": "What helps you come back to the present when your mind races ahead?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-023",
+   "theme": "calm",
+   "text": "What does your home sound like at its most peaceful hour?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-024",
+   "theme": "calm",
+   "text": "If today's stress were weather, what kind would it be, and is it passing?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-025",
+   "theme": "calm",
+   "text": "What does the air feel like on your skin right now: warm, cool, still, or moving?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-026",
+   "theme": "calm",
+   "text": "What texture or fabric feels most soothing to you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-027",
+   "theme": "calm",
+   "text": "What worry from last year never came true?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-028",
+   "theme": "calm",
+   "text": "Which simple chore, like washing dishes or folding laundry, can feel peaceful to you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-029",
+   "theme": "calm",
+   "text": "When you feel rushed, what is usually the cause?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-030",
+   "theme": "calm",
+   "text": "What would you notice on a slow ten-minute walk around your block?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-031",
+   "theme": "calm",
+   "text": "What are you looking forward to that has no pressure attached?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-032",
+   "theme": "calm",
+   "text": "How does your space affect your mood, and what one change would make it calmer?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-033",
+   "theme": "calm",
+   "text": "What are you waiting for right now, and how could the waiting feel easier?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-034",
+   "theme": "calm",
+   "text": "When things feel like a lot, what words help you steady yourself?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-035",
+   "theme": "calm",
+   "text": "Which part of your day could use a five-minute pause?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-036",
+   "theme": "calm",
+   "text": "How would it feel to end today without checking anything off a list?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cal-037",
+   "theme": "calm",
+   "text": "What season, time of day, or kind of light makes you feel most peaceful?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-001",
+   "theme": "work",
+   "text": "What part of your work, paid or unpaid, makes you lose track of time?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-002",
+   "theme": "work",
+   "text": "What problem do people bring to you because they trust you to solve it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-003",
+   "theme": "work",
+   "text": "What did you accomplish this week that nobody saw?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-004",
+   "theme": "work",
+   "text": "If you could redesign one hour of your workday, which hour would it be and how?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-005",
+   "theme": "work",
+   "text": "What does meaningful work mean to you, in one sentence?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-006",
+   "theme": "work",
+   "text": "Who at work or school made a difference to you, and how?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-007",
+   "theme": "work",
+   "text": "What task do you avoid, and what would make it easier to start?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-008",
+   "theme": "work",
+   "text": "What would you do for work if money weren't a factor?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-009",
+   "theme": "work",
+   "text": "Which of your strengths goes unused in your current role?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-010",
+   "theme": "work",
+   "text": "What is the most satisfying project you've ever finished?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-011",
+   "theme": "work",
+   "text": "How do you know you've done a good job, apart from what others say?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-012",
+   "theme": "work",
+   "text": "What would make next week at work 10 percent better?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-013",
+   "theme": "work",
+   "text": "What does a good boss, teacher, or leader do that you want to copy?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-014",
+   "theme": "work",
+   "text": "Where do you draw the line between work time and your own time?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-015",
+   "theme": "work",
+   "text": "What did you learn this week that you could teach a coworker?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-016",
+   "theme": "work",
+   "text": "How does your work help someone you'll never meet?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-017",
+   "theme": "work",
+   "text": "What excited you at the start of your job, and is it still there?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-018",
+   "theme": "work",
+   "text": "What would you like to be doing more of five years from now?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-019",
+   "theme": "work",
+   "text": "Which work habit would you like to unlearn?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-020",
+   "theme": "work",
+   "text": "When during the day do you do your best thinking?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-021",
+   "theme": "work",
+   "text": "What kind of recognition matters most to you at work?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-022",
+   "theme": "work",
+   "text": "What would you tell someone starting the job you have now?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-023",
+   "theme": "work",
+   "text": "Which tool, method, or shortcut saves you the most time?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-024",
+   "theme": "work",
+   "text": "What do you want your work to say about you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-025",
+   "theme": "work",
+   "text": "What question are you hesitant to ask at work, and who could answer it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-026",
+   "theme": "work",
+   "text": "How do you recharge after a demanding day?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-027",
+   "theme": "work",
+   "text": "What did your first job teach you that still matters?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-028",
+   "theme": "work",
+   "text": "What does your ideal workspace look, sound, and feel like?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-029",
+   "theme": "work",
+   "text": "What small contribution could you make tomorrow that would help your team?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-030",
+   "theme": "work",
+   "text": "What makes a task feel meaningful rather than just busy?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-031",
+   "theme": "work",
+   "text": "Which part of your role would you happily hand off, and to whom?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-032",
+   "theme": "work",
+   "text": "What kind of problem do you most enjoy solving?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-033",
+   "theme": "work",
+   "text": "How has your idea of a good career changed over time?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-034",
+   "theme": "work",
+   "text": "What did a coworker or classmate do recently that impressed you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-035",
+   "theme": "work",
+   "text": "What would you try at work if you weren't worried about looking silly?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "wor-036",
+   "theme": "work",
+   "text": "What part of your day feels most connected to your sense of purpose?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-001",
+   "theme": "memories",
+   "text": "What is the earliest memory you're sure is truly yours?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-002",
+   "theme": "memories",
+   "text": "Describe your childhood bedroom in as much detail as you can.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-003",
+   "theme": "memories",
+   "text": "What song takes you right back to a specific year? Where were you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-004",
+   "theme": "memories",
+   "text": "What was a typical summer day like when you were ten?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-005",
+   "theme": "memories",
+   "text": "Who was your favorite teacher, and what did they do differently?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-006",
+   "theme": "memories",
+   "text": "What meal from your childhood would you love to taste again?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-007",
+   "theme": "memories",
+   "text": "Describe a time you got lost and how you found your way.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-008",
+   "theme": "memories",
+   "text": "What toy, game, or object did you treasure as a kid?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-009",
+   "theme": "memories",
+   "text": "What is the best trip you've ever taken, and which moment stands out?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-010",
+   "theme": "memories",
+   "text": "How did your family spend holidays when you were growing up?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-011",
+   "theme": "memories",
+   "text": "Describe a time you laughed so hard you couldn't stop.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-012",
+   "theme": "memories",
+   "text": "What was the first thing you bought with your own money?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-013",
+   "theme": "memories",
+   "text": "Which smell brings back a strong memory, and what is that memory?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-014",
+   "theme": "memories",
+   "text": "What did you want to be when you grew up, and why?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-015",
+   "theme": "memories",
+   "text": "Describe a day that changed the direction of your life.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-016",
+   "theme": "memories",
+   "text": "Who was your first close friend, and what did you do together?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-017",
+   "theme": "memories",
+   "text": "What small, ordinary memory do you keep for no clear reason?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-018",
+   "theme": "memories",
+   "text": "What was your first place of your own like?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-019",
+   "theme": "memories",
+   "text": "Describe a time someone stood up for you.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-020",
+   "theme": "memories",
+   "text": "What did a weekend morning look like in your house as a kid?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-021",
+   "theme": "memories",
+   "text": "What story does your family tell about you over and over?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-022",
+   "theme": "memories",
+   "text": "Recall a time you were brave as a child. What did you do?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-023",
+   "theme": "memories",
+   "text": "What did your neighborhood sound like when you were young?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-024",
+   "theme": "memories",
+   "text": "Which photo of yourself do you like most, and what was happening when it was taken?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-025",
+   "theme": "memories",
+   "text": "What lesson did you learn the hard way as a teenager?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-026",
+   "theme": "memories",
+   "text": "Describe the first time you remember feeling proud of yourself.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-027",
+   "theme": "memories",
+   "text": "What was the best gift you ever received, and who gave it to you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-028",
+   "theme": "memories",
+   "text": "Describe a rainy day you still remember clearly.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-029",
+   "theme": "memories",
+   "text": "What hobby did you have years ago that you miss?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-030",
+   "theme": "memories",
+   "text": "Which year of your life would you like to revisit for one day?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-031",
+   "theme": "memories",
+   "text": "What did you believe as a kid that makes you smile now?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-032",
+   "theme": "memories",
+   "text": "Describe the day you met someone who became important to you.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-033",
+   "theme": "memories",
+   "text": "What did you collect as a kid, and what happened to the collection?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-034",
+   "theme": "memories",
+   "text": "What moment from the past year do you want to make sure you never forget?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-035",
+   "theme": "memories",
+   "text": "What did your school lunch usually look like?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "mem-036",
+   "theme": "memories",
+   "text": "What game did you invent or play outside with other kids?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-001",
+   "theme": "creativity",
+   "text": "Describe the view from a window you know well, using only sounds and smells.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-002",
+   "theme": "creativity",
+   "text": "If your mood today were a color, what color would it be and why?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-003",
+   "theme": "creativity",
+   "text": "Write the first line of a story that begins in the room you're in right now.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-004",
+   "theme": "creativity",
+   "text": "What would you make with a free afternoon and a box of art supplies?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-005",
+   "theme": "creativity",
+   "text": "Invent a holiday. What is it called, and how do people celebrate it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-006",
+   "theme": "creativity",
+   "text": "Describe your morning as if you were narrating a nature documentary.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-007",
+   "theme": "creativity",
+   "text": "What everyday object could you turn into something completely different?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-008",
+   "theme": "creativity",
+   "text": "If you opened a small shop, what would it sell and what would you name it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-009",
+   "theme": "creativity",
+   "text": "Write a short letter to an object you use every day.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-010",
+   "theme": "creativity",
+   "text": "What creative project did you abandon, and what would it take to restart it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-011",
+   "theme": "creativity",
+   "text": "Describe a dream you remember, then give it a new ending.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-012",
+   "theme": "creativity",
+   "text": "What would your perfect day look like as a movie poster?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-013",
+   "theme": "creativity",
+   "text": "Combine two of your hobbies into one new activity. What is it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-014",
+   "theme": "creativity",
+   "text": "What might your handwriting reveal about you to a stranger?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-015",
+   "theme": "creativity",
+   "text": "Describe today's weather as if it were a person walking into the room.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-016",
+   "theme": "creativity",
+   "text": "Make up a recipe using only what's in your fridge right now.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-017",
+   "theme": "creativity",
+   "text": "If your life had a theme song, what would the chorus say?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-018",
+   "theme": "creativity",
+   "text": "What rule could you break on purpose in your next creative attempt?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-019",
+   "theme": "creativity",
+   "text": "Write six words that sum up your week.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-020",
+   "theme": "creativity",
+   "text": "What would you build if you had a garage, a set of tools, and a month?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-021",
+   "theme": "creativity",
+   "text": "Pick a stranger you saw today and invent their backstory.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-022",
+   "theme": "creativity",
+   "text": "What color would you paint your front door, and what would it say to visitors?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-023",
+   "theme": "creativity",
+   "text": "If you could add one new room to your home, what would it be for?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-024",
+   "theme": "creativity",
+   "text": "What have you made with your hands that you're proud of?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-025",
+   "theme": "creativity",
+   "text": "Sketch a quick map of a place you love, then write about one spot on it.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-026",
+   "theme": "creativity",
+   "text": "Write a two-sentence spooky story set in your kitchen.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-027",
+   "theme": "creativity",
+   "text": "What would a museum about your life display in its first room?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-028",
+   "theme": "creativity",
+   "text": "Pick a random word from the nearest book and connect it to your day.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-029",
+   "theme": "creativity",
+   "text": "Where do ideas find you most often: walking, showering, talking, or somewhere else?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-030",
+   "theme": "creativity",
+   "text": "If a passing bird wrote a review of your home, what would it say?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-031",
+   "theme": "creativity",
+   "text": "Describe a sound you love so well that someone could hear it from your words.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-032",
+   "theme": "creativity",
+   "text": "Name a band, a boat, and a bakery. Explain one of the names.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-033",
+   "theme": "creativity",
+   "text": "What did you love creating as a child that you could try again?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-034",
+   "theme": "creativity",
+   "text": "Invent a tiny superpower that would only help with everyday chores.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-035",
+   "theme": "creativity",
+   "text": "Rewrite a frustrating moment from this week as a comedy scene.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "cre-036",
+   "theme": "creativity",
+   "text": "What are you curious about right now that you could explore for fun?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-001",
+   "theme": "body",
+   "text": "At what point in your day do you feel most awake and energized?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-002",
+   "theme": "body",
+   "text": "What kind of movement makes you feel good, not just busy?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-003",
+   "theme": "body",
+   "text": "What food leaves you feeling good an hour after you eat it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-004",
+   "theme": "body",
+   "text": "How did you sleep last night, and what might have made it better?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-005",
+   "theme": "body",
+   "text": "What signals does your body send you when you need a break?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-006",
+   "theme": "body",
+   "text": "What outdoor activity do you wish you did more often?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-007",
+   "theme": "body",
+   "text": "Describe the last time you felt pleasantly tired after doing something active.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-008",
+   "theme": "body",
+   "text": "What sound, song, or rhythm makes you want to move?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-009",
+   "theme": "body",
+   "text": "What is one way you could add a little more daylight to your day?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-010",
+   "theme": "body",
+   "text": "What drink do you enjoy most at different times of the day?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-011",
+   "theme": "body",
+   "text": "Which piece of clothing makes you feel most comfortable in your own skin?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-012",
+   "theme": "body",
+   "text": "What small physical task do you enjoy finishing, like making the bed?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-013",
+   "theme": "body",
+   "text": "What physical skill, like swimming or dancing, would you like to learn?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-014",
+   "theme": "body",
+   "text": "When do you feel physically strongest?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-015",
+   "theme": "body",
+   "text": "What is one thing you can do tomorrow to treat your body kindly?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-016",
+   "theme": "body",
+   "text": "Describe the most refreshing shower, bath, or swim you remember.",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-017",
+   "theme": "body",
+   "text": "How do screens affect your energy at the end of the day?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-018",
+   "theme": "body",
+   "text": "What snack always lifts your mood?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-019",
+   "theme": "body",
+   "text": "What makes a walk feel good to you: company, music, or quiet?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-020",
+   "theme": "body",
+   "text": "What does your body crave after a long week: movement, stillness, or sleep?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-021",
+   "theme": "body",
+   "text": "What helps you feel fresh again after sitting for too long?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-022",
+   "theme": "body",
+   "text": "What do you notice about your posture right now?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-023",
+   "theme": "body",
+   "text": "What is your favorite stretch, and when do you do it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-024",
+   "theme": "body",
+   "text": "How does eating slowly, without a screen, change a meal for you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-025",
+   "theme": "body",
+   "text": "How does time in nature change the way you feel?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-026",
+   "theme": "body",
+   "text": "What time do you naturally want to go to bed when nothing is planned?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-027",
+   "theme": "body",
+   "text": "Which chore secretly counts as exercise for you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-028",
+   "theme": "body",
+   "text": "What is your favorite thing to cook when you have time?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-029",
+   "theme": "body",
+   "text": "What food have you learned to like as an adult?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-030",
+   "theme": "body",
+   "text": "What do your feet feel like right now, and when did you last go barefoot?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-031",
+   "theme": "body",
+   "text": "How does your body feel right after a good, long laugh?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-032",
+   "theme": "body",
+   "text": "What would you like your daily movement habit to look like a month from now?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-033",
+   "theme": "body",
+   "text": "Which of your five senses do you enjoy using most?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-034",
+   "theme": "body",
+   "text": "What helps you wake up feeling ready for the day?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-035",
+   "theme": "body",
+   "text": "What healthy habit have you kept for more than a year?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "bod-036",
+   "theme": "body",
+   "text": "How can you tell you've had a genuinely good day, physically?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-001",
+   "theme": "values",
+   "text": "What three values would you want your closest friends to see in you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-002",
+   "theme": "values",
+   "text": "When did you stand up for something even though it was uncomfortable?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-003",
+   "theme": "values",
+   "text": "What does fairness mean to you in everyday life?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-004",
+   "theme": "values",
+   "text": "Which rule do you follow even when nobody would know if you broke it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-005",
+   "theme": "values",
+   "text": "What would you never compromise on, even for a lot of money?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-006",
+   "theme": "values",
+   "text": "Who do you know that lives by their values, and how can you tell?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-007",
+   "theme": "values",
+   "text": "What value did you learn from your family, and what is one you chose yourself?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-008",
+   "theme": "values",
+   "text": "What does honesty look like when it's hard?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-009",
+   "theme": "values",
+   "text": "When have your actions not matched what you believe? What happened?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-010",
+   "theme": "values",
+   "text": "What does kindness look like on a busy day?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-011",
+   "theme": "values",
+   "text": "What cause do you care about, and what small thing could you do for it?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-012",
+   "theme": "values",
+   "text": "How do you decide what's right when two good choices conflict?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-013",
+   "theme": "values",
+   "text": "What would you like to pass on to the next generation?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-014",
+   "theme": "values",
+   "text": "Which of your values has grown stronger in the last few years?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-015",
+   "theme": "values",
+   "text": "How does the way you spend money reflect what you value?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-016",
+   "theme": "values",
+   "text": "What does respect look like between people who disagree?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-017",
+   "theme": "values",
+   "text": "What do you think you owe to your community?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-018",
+   "theme": "values",
+   "text": "What gives your life a sense of meaning on an ordinary day?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-019",
+   "theme": "values",
+   "text": "When, if ever, is it okay to bend a rule?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-020",
+   "theme": "values",
+   "text": "What would your ideal neighborhood value most?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-021",
+   "theme": "values",
+   "text": "What small act of integrity have you witnessed recently?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-022",
+   "theme": "values",
+   "text": "What does generosity mean to you beyond giving money?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-023",
+   "theme": "values",
+   "text": "What do you want to stand for, in one sentence?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-024",
+   "theme": "values",
+   "text": "How do you treat people who can do nothing for you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-025",
+   "theme": "values",
+   "text": "What promise have you kept that really mattered?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-026",
+   "theme": "values",
+   "text": "What does courage look like in your daily life?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-027",
+   "theme": "values",
+   "text": "If you wrote a short code of conduct for yourself, what would the first three lines say?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-028",
+   "theme": "values",
+   "text": "What do you value about keeping things simple?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-029",
+   "theme": "values",
+   "text": "Which choice from this week best reflected who you want to be?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-030",
+   "theme": "values",
+   "text": "How do you want people to feel after spending time with you?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-031",
+   "theme": "values",
+   "text": "What do you think is worth waiting for?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-032",
+   "theme": "values",
+   "text": "How would you respond if you heard a friend being criticized unfairly?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-033",
+   "theme": "values",
+   "text": "What role does patience play in the life you want?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-034",
+   "theme": "values",
+   "text": "What value would you like to practice more deliberately this month?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-035",
+   "theme": "values",
+   "text": "Which value do you find hardest to live by, and why?",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "val-036",
+   "theme": "values",
+   "text": "What makes you proud to belong to a group, team, or community?",
+   "added": "2026-11-30"
+  }
+ ]
+}
