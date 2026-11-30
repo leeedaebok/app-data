@@ -27,6 +27,7 @@ https://raw.githubusercontent.com/leeedaebok/app-data/master/data/<앱>/<파일>
 | gonggoalimi | `data/gonggoalimi/notices.json` | 모집중 사업공고 | K-Startup (data.go.kr 15125364) |
 | dongnebokji | `data/dongnebokji/index.json` + `r0000~r0226.json` | 시군구별 복지 제도 227개 지역 | 보조금24(15113968) + 복지로(B554287) |
 | yakguk | `data/yakguk/index.json` + `s_<시도>.json` 16개 + `holidays.json` + `validation.json` | 전국 약국 운영시간 + 영업상태 교차검증 (**주 1회**) | 국립중앙의료원 약국(15000576) × 행안부 인허가 약국(15045036) + 공휴일 ICS |
+| journalprompts | `data/journalprompts/prompts.json` | 매일 저널 질문(10개 테마, id 영구·삭제 대신 `retired`) — **수집기 없음, 사람이 publish** | 직접 창작. 원본·도구는 `D:\claude_workspace\journalprompts\data\` (`tools/publish.py`) |
 | haneul | `data/haneul/alerts.json` | 발효 중 기상특보·예비특보(시도·시군구로 풀어 둠) + 최근 2일 국내 유감 지진(시도별 진도) (**10분**) | 기상청 기상특보(15000415, 공공누리 1유형) · 지진정보(15000420) |
 
 ⚠️ **haneul 은 `refresh.bat` 이 돌리지 않는다.** 수집기 이름이 `collect.py` 가 아니라 `alerts.py` 다 —
