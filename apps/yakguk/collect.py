@@ -257,6 +257,25 @@ def _hira_id(h):
 
 
 HIRA_MAX_PASSES = 3
+# 🚨2026-12-09-11: 심평원 서버가 페이지 중간에 resultCode=99(WebLogic 연결 풀 dsOpenapi 고갈)를 돌려
+# 수집 전체가 날아갔다(9일째 정체, 매시 재시도도 매번 중간에 실패). 일시 고갈이라 **그 페이지만** 쉬었다
+# 다시 부르면 된다 — 받은 앞 페이지는 버리지 않는다. 다른 코드(키 오류 30 등)는 재시도해도 소용없어 즉시 실패.
+HIRA_RETRY_CODES = ('99',)
+HIRA_PAGE_RETRY_WAITS = (10, 20, 40, 60, 90)
+
+
+def _hira_page(key, page):
+    """S3 한 페이지. resultCode=99 면 쉬었다가 같은 페이지를 다시 부른다(최대 len(HIRA_PAGE_RETRY_WAITS)번)."""
+    for wait in HIRA_PAGE_RETRY_WAITS + (None,):
+        r = _get(f'{HIRA_URL}?serviceKey={key}&pageNo={page}&numOfRows=1000')
+        root = ET.fromstring(r.content)
+        code = root.findtext('header/resultCode')
+        if code == '00':
+            return root
+        if code not in HIRA_RETRY_CODES or wait is None:
+            raise RuntimeError(f'S3 API resultCode={code} {root.findtext("header/resultMsg")}')
+        print(f'[약국] S3 {page}쪽 resultCode={code} — {wait}초 뒤 같은 쪽 다시')
+        time.sleep(wait)
 
 
 def fetch_hira(key):
@@ -271,11 +290,7 @@ def fetch_hira(key):
     for attempt in range(HIRA_MAX_PASSES):
         page, got = 1, 0
         while True:
-            r = _get(f'{HIRA_URL}?serviceKey={key}&pageNo={page}&numOfRows=1000')
-            root = ET.fromstring(r.content)
-            code = root.findtext('header/resultCode')
-            if code != '00':
-                raise RuntimeError(f'S3 API resultCode={code} {root.findtext("header/resultMsg")}')
+            root = _hira_page(key, page)
             total = int(root.findtext('body/totalCount') or 0)
             batch = [{c.tag: (c.text or '').strip() for c in it} for it in root.iter('item')]
             for h in batch:

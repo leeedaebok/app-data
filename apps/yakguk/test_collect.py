@@ -346,5 +346,29 @@ class FetchHiraDedupTest(unittest.TestCase):
         self.assertEqual(len(rows), 2)   # 모자란 채로 돌려준다 → s3_complete 가드가 막는다
 
 
+    def _err(self, code):
+        r = self._Resp([], 0)
+        r.content = (f'<response><header><resultCode>{code}</resultCode><resultMsg>m</resultMsg></header>'
+                     f'<body></body></response>').encode()
+        return r
+
+    def test_code99_retries_same_page_and_keeps_earlier_pages(self):
+        # 2026-12-09-11 실측: 중간 페이지에서 99(연결 풀 고갈) — 그 쪽만 다시 받는다
+        R = self._Resp
+        rows, total = self._run([[R(['a', 'b'], 4), self._err('99'), self._err('99'), R(['c', 'd'], 4)]])
+        self.assertEqual(total, 4)
+        self.assertEqual(sorted(r['ykiho'] for r in rows), ['a', 'b', 'c', 'd'])
+
+    def test_code99_gives_up_after_retries(self):
+        R = self._Resp
+        seq = [R(['a', 'b'], 4)] + [self._err('99')] * (len(C.HIRA_PAGE_RETRY_WAITS) + 1)
+        with self.assertRaisesRegex(RuntimeError, 'resultCode=99'):
+            self._run([seq])
+
+    def test_other_codes_fail_immediately(self):
+        with self.assertRaisesRegex(RuntimeError, 'resultCode=30'):
+            self._run([[self._err('30')]])
+
+
 if __name__ == '__main__':
     unittest.main()
