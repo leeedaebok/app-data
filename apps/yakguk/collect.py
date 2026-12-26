@@ -264,10 +264,27 @@ HIRA_RETRY_CODES = ('99',)
 HIRA_PAGE_RETRY_WAITS = (10, 20, 40, 60, 90)
 
 
+def _hira_transient(e):
+    """심평원 쪽 일시 장애인가 — 5xx·시간 초과·연결 끊김. 4xx(키·주소 오류)는 다시 불러도 소용없다."""
+    resp = getattr(e, 'response', None)
+    return resp is None or resp.status_code >= 500
+
+
 def _hira_page(key, page):
-    """S3 한 페이지. resultCode=99 면 쉬었다가 같은 페이지를 다시 부른다(최대 len(HIRA_PAGE_RETRY_WAITS)번)."""
+    """S3 한 페이지. resultCode=99 면 쉬었다가 같은 페이지를 다시 부른다(최대 len(HIRA_PAGE_RETRY_WAITS)번).
+
+    🚨2026-12-23-25: 23쪽 하나가 HTTP 504(게이트웨이 시간 초과)를 돌려 수집 전체가 사흘 실패했다 —
+    `_get` 의 3회(3·6·9초)로는 모자랐다. 5xx·연결 오류도 99 처럼 그 쪽만 길게 쉬었다 다시 부른다.
+    """
     for wait in HIRA_PAGE_RETRY_WAITS + (None,):
-        r = _get(f'{HIRA_URL}?serviceKey={key}&pageNo={page}&numOfRows=1000')
+        try:
+            r = _get(f'{HIRA_URL}?serviceKey={key}&pageNo={page}&numOfRows=1000')
+        except requests.RequestException as e:
+            if wait is None or not _hira_transient(e):
+                raise
+            print(f'[약국] S3 {page}쪽 {type(e).__name__} — {wait}초 뒤 같은 쪽 다시')
+            time.sleep(wait)
+            continue
         root = ET.fromstring(r.content)
         code = root.findtext('header/resultCode')
         if code == '00':

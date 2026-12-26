@@ -365,6 +365,47 @@ class FetchHiraDedupTest(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, 'resultCode=99'):
             self._run([seq])
 
+    def _run_raising(self, seq):
+        it = iter(seq)
+
+        def fake_get(url):
+            x = next(it)
+            if isinstance(x, Exception):
+                raise x
+            return x
+        orig_get, orig_sleep = C._get, C.time.sleep
+        C._get, C.time.sleep = fake_get, (lambda s: None)
+        try:
+            return C.fetch_hira('k')
+        finally:
+            C._get, C.time.sleep = orig_get, orig_sleep
+
+    @staticmethod
+    def _http(status):
+        import requests
+        resp = requests.Response()
+        resp.status_code = status
+        return requests.HTTPError(f'{status} Server Error', response=resp)
+
+    def test_http_504_retries_same_page(self):
+        # 2026-12-23-25 실측: 23쪽 504 하나로 수집 전체가 실패했다
+        import requests
+        R = self._Resp
+        rows, total = self._run_raising([R(['a', 'b'], 4), self._http(504),
+                                         requests.ConnectionError('reset'), R(['c', 'd'], 4)])
+        self.assertEqual(sorted(r['ykiho'] for r in rows), ['a', 'b', 'c', 'd'])
+
+    def test_http_4xx_fails_immediately(self):
+        import requests
+        with self.assertRaises(requests.HTTPError):
+            self._run_raising([self._http(403), self._Resp(['a'], 1)])
+
+    def test_http_504_gives_up_after_retries(self):
+        import requests
+        seq = [self._http(504)] * (len(C.HIRA_PAGE_RETRY_WAITS) + 1)
+        with self.assertRaises(requests.HTTPError):
+            self._run_raising(seq)
+
     def test_other_codes_fail_immediately(self):
         with self.assertRaisesRegex(RuntimeError, 'resultCode=30'):
             self._run([[self._err('30')]])
