@@ -438,6 +438,14 @@ def build(nmc, mois, today, hira=None):
         h = hidx.find(it.get('dutyName'), it.get('dutyAddr'), it.get('dutyTel1')) if hidx else None
         if hidx is not None:
             verdict['s3_matched' if h else 's3_unmatched'] += 1
+        # S1 좌표가 비면(12/29 KeyError 'wgs84Lat' 로 수집 전체가 실패했다) S3 좌표로 채우고, 그것도 없으면 그 한 곳만 뺀다
+        if _geo_of(it.get('wgs84Lat'), it.get('wgs84Lon')) is None:
+            g = _geo_of(h.get('YPos'), h.get('XPos')) if h else None
+            if g is None:
+                verdict['no_geo'] += 1
+                continue
+            it = dict(it, wgs84Lat=g[0], wgs84Lon=g[1])
+            verdict['geo_from_s3'] += 1
         if cand:
             verdict['s2_matched'] += 1
             best = sorted(cand, key=lambda r: r['영업상태명'] != '영업/정상')[0]
@@ -551,6 +559,15 @@ def _resolve_geo(nlat, nlon, mlat, mlon, h):
     return None
 
 
+def _geo_of(lat, lon):
+    """(lat, lon) float 쌍, 비었거나 숫자가 아니면 None."""
+    try:
+        a, b = float(lat), float(lon)
+    except (TypeError, ValueError):
+        return None
+    return a, b
+
+
 def make_rec(it, sido, sgg, v, extra):
     t = []
     for i in range(1, 9):
@@ -624,6 +641,8 @@ def guards(nmc, nmc_total, recs, verdict, holidays, prev, today, hira=None, hira
         add('s1_s3_match', m3 / max(n, 1) >= 0.95, f'{m3 / max(n, 1):.1%}', 'S1↔S3 짝 비율 ≥ 95% (9/11 98.1%)')
         gf = verdict['geo_fixed']
         add('geo_fixed_ratio', gf / max(n, 1) <= 0.03, gf, 'S3 로 좌표 교체 ≤ 3% (9/11 약 1%)')
+        ng = verdict['no_geo']
+        add('no_geo_ratio', ng / max(n, 1) <= 0.005, ng, 'S1·S3 둘 다 좌표 없어 뺀 곳 ≤ 0.5% (12/29 신설)')
     cl = verdict['closed'] + verdict['closed?']
     add('closed_ratio', cl / max(n, 1) <= 0.02, f'{cl} ({cl / max(n, 1):.2%})', '폐업·폐업의심 ≤ 2%')
     add('suspended_ratio', verdict['suspended'] / max(n, 1) <= 0.01, verdict['suspended'], '휴업 ≤ 1%')

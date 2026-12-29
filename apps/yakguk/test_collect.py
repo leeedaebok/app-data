@@ -232,6 +232,21 @@ class VerdictTest(unittest.TestCase):
                                   hira=[_hira('가나약국', '서울특별시 마포구 백범로 1')])
         self.assertEqual(got, {'A': 'ok'})
 
+    def test_missing_s1_geo_uses_hira_or_skips_one(self):
+        # 12/29 실측: S1 한 곳에 wgs84Lat 키가 없어 KeyError 로 수집 전체가 실패했다
+        a = _nmc('A', '가나약국', '서울특별시 마포구 백범로 1')
+        del a['wgs84Lat'], a['wgs84Lon']
+        b = _nmc('B', '다라약국', '서울특별시 마포구 백범로 2', tel='02-333-4444')
+        b['wgs84Lat'] = ''
+        c = _nmc('C', '마바약국', '서울특별시 마포구 백범로 3', tel='02-555-6666')
+        recs, v, _, _ = C.build([a, b, c], [], self.today,
+                                hira=[_hira('가나약국', '서울특별시 마포구 백범로 1')])
+        ids = {r['id']: r for r in recs}
+        self.assertEqual(sorted(ids), ['A', 'C'])
+        self.assertEqual((ids['A']['lat'], ids['A']['lon']), (37.5, 127.0))
+        self.assertEqual(v['geo_from_s3'], 1)
+        self.assertEqual(v['no_geo'], 1)
+
     def test_resolve_geo(self):
         h = {'YPos': '37.5000', 'XPos': '127.0000'}
         # S1 이 S3 와 가깝다 → S1 맞음
