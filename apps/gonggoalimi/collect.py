@@ -38,7 +38,10 @@ PUBLIC = "https://nidapi.k-startup.go.kr/api/kisedKstartupService/v1/getAnnounce
 PER_PAGE = 100
 MAX_PAGES = 20          # 모집중은 통상 300건 안팎. 늘어날 여지를 두고 상한만 걸어둔다.
 CONTENT_LIMIT = 600     # 공고 본문은 앱에서 요약으로만 쓴다. 전문을 담으면 파일이 5배가 된다.
-SHRINK_GUARD = 0.5      # 직전 수집 대비 이만큼 밑으로 줄면 이상으로 보고 중단한다.
+# 직전 파일에서 **아직 마감되지 않은** 공고가 새 목록에 이만큼도 없으면 이상으로 보고 중단한다.
+# 총건수로 재던 2027-01-02 이전 판은 연말 마감(12/31 하루 60건)을 이상으로 오인해 갱신을 막았다.
+# 지난 44일 실측은 98-100% 라 정상인 날은 걸리지 않는다.
+SURVIVE_GUARD = 0.7
 
 # 앱이 실제로 읽는 필드만 남긴다(KStartupItem 매핑과 1:1).
 FIELDS = [
@@ -139,14 +142,21 @@ def collect(service_key):
     return notices, pages
 
 
-def previous_count():
+def previous():
     if not OUT.exists():
-        return None
+        return []
     try:
         with OUT.open(encoding="utf-8") as f:
-            return int(json.load(f).get("count") or 0)
+            return json.load(f).get("notices") or []
     except Exception:
-        return None
+        return []
+
+
+def survivors(old, new, today):
+    """(직전 파일에서 아직 안 끝난 공고 수, 그중 새 목록에 남은 수). 마감돼 빠진 것은 세지 않는다."""
+    now = {_s(r.get("pbanc_sn")) for r in new}
+    live = [_s(r.get("pbanc_sn")) for r in old if (parse_ymd(r.get("pbanc_rcpt_end_dt")) or today) >= today]
+    return len(live), sum(pk in now for pk in live)
 
 
 def main():
@@ -165,10 +175,12 @@ def main():
     if not notices:
         raise SystemExit("[중단] 수집 결과가 0건이다.")
 
-    prev = previous_count()
-    if prev and len(notices) < prev * SHRINK_GUARD:
+    old = previous()
+    prev = len(old) or None
+    live, kept = survivors(old, notices, datetime.now(KST).date())
+    if kept < live * SURVIVE_GUARD:
         raise SystemExit(
-            f"[중단] 건수가 급감했다 ({prev} → {len(notices)}). "
+            f"[중단] 마감 전인 공고가 사라졌다 ({live}건 중 {kept}건만 남음, 전체 {prev} → {len(notices)}). "
             "원본 이상이 의심되므로 기존 파일을 유지한다."
         )
 
